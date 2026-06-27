@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+  
+  --color-bakery-bg: #FDFBF7;
+  --color-bakery-accent: #C55A37; /* Terracotta / Warm crust brown */
+  --color-bakery-accent-hover: #A0472B;
+  --color-bakery-text: #2D3748; /* Dark charcoal grey */
+}
+
+@layer base {
+  body {
+    @apply bg-bakery-bg text-bakery-text font-sans antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
